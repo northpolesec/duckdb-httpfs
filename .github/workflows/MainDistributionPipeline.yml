@@ -14,19 +14,19 @@ concurrency:
 jobs:
   duckdb-stable-build:
     name: Build extension binaries
-    uses: duckdb/extension-ci-tools/.github/workflows/_extension_distribution.yml@v1.5-variegata
+    uses: duckdb/extension-ci-tools/.github/workflows/_extension_distribution.yml@df39a712b467b1cdfad8d0da99276f11eecdb7c6 # main, first commit with SHA-pinned actions
     with:
       extension_name: httpfs
       duckdb_version: v1.5.4
-      ci_tools_version: v1.5-variegata
+      ci_tools_version: df39a712b467b1cdfad8d0da99276f11eecdb7c6
 
   code-quality:
     name: Code Quality
-    uses: duckdb/extension-ci-tools/.github/workflows/_extension_code_quality.yml@v1.5-variegata
+    uses: duckdb/extension-ci-tools/.github/workflows/_extension_code_quality.yml@df39a712b467b1cdfad8d0da99276f11eecdb7c6 # main, first commit with SHA-pinned actions
     with:
       extension_name: httpfs
       duckdb_version: v1.5.4
-      ci_tools_version: v1.5-variegata
+      ci_tools_version: df39a712b467b1cdfad8d0da99276f11eecdb7c6
       extra_toolchains: 'python3'
       format_checks: 'format'
 
